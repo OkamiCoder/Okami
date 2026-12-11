@@ -31,15 +31,15 @@
 .cta:hover { color: var(--fg); }
 .cta:hover i { border-color: var(--fg); }
 .cta:hover:before,.socials a:hover:before { transform: scaleX(1); }
-.specimen { position: relative; text-align: center; align-self: center; margin-top: -5%; color: var(--muted); font-size: 8px; letter-spacing: .12em; }
+.specimen { position: relative; text-align: center; align-self: center; margin-top: -5%; color: var(--muted); font-size: 7px; letter-spacing: .12em; }
 .specimen__label { display: flex; align-items: center; justify-content: center; gap: 9px; }
 .specimen__label b { font-weight: 500; color: var(--sub); }
 .specimen__drawing { position: relative; aspect-ratio: 1.17; }
 .scope,.specimen__figure { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: contain; }
 .scope { opacity: .47; }
-.specimen__figure { width: 91%; height: 100%; left: 4.5%; will-change: transform; }
-.specimen__kanji { position: absolute; right: 2%; bottom: 9%; font: clamp(18px,2.7vw,45px) serif; color: var(--sub); }
-.specimen figcaption { font-size: 8px; letter-spacing: .15em; position: relative; }
+.specimen__figure { width: 78%; height: 100%; left: 11%; will-change: transform; }
+.specimen__kanji { position: absolute; right: 2%; bottom: 9%; font: clamp(16px,2.35vw,39px) serif; color: var(--sub); }
+.specimen figcaption { font-size: 7px; letter-spacing: .15em; position: relative; }
 .specimen figcaption span { color: var(--muted); }
 .specimen figcaption i { width: 4px; height: 4px; margin-right: 6px; }
 .corner { position: absolute; width: 11px; height: 11px; color: var(--sub); pointer-events: none; }

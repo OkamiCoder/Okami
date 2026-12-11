@@ -25,10 +25,10 @@
   .hero__role { font-size: 14px; }
   .hero__role>span { font-size: 18px; }
   .cta { margin-top: 12px; }
-  .specimen { width: min(65%,250px); align-self: flex-end; margin: -16px 0 0; }
+  .specimen { width: min(58%,225px); align-self: flex-end; margin: 8px 0 0; }
   .specimen__drawing { aspect-ratio: 1.25; }
-  .specimen__label,.specimen figcaption { font-size: 7px; }
-  .specimen__kanji { font-size: 23px; }
+  .specimen__label,.specimen figcaption { font-size: 6.5px; }
+  .specimen__kanji { font-size: 20px; }
   .terrain { height: 47%; }
   .hero__scale { display: none; }
   .profile,.projects,.pillars,footer { grid-template-columns: 1fr; }
