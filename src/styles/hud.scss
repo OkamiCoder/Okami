@@ -1,0 +1,38 @@
+@font-face { font-family: JetBrains Mono; src: url('/assets/mono.ttf') format('truetype'); font-display: swap
+}
+:root { --bg: #050505; --fg: #fafafa; --border: #262626; --muted: #aaa; --sub: #d4d4d4; --grid: rgba(212,212,212,.065); --mono: 'JetBrains Mono',monospace; --display: 'Space Grotesk',Arial,sans-serif; color-scheme: dark; }
+:root[data-theme=light] { --bg: #fafafa; --fg: #050505; --border: #d4d4d4; --muted: #555; --sub: #262626; --grid: rgba(38,38,38,.08); color-scheme: light; }
+*,*::before,*::after { box-sizing: border-box; border-radius: 0!important; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; scrollbar-color: var(--muted) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px var(--display); overflow-x: hidden; }
+button,a { color: inherit; font: inherit; }
+a { text-decoration: none; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+a:focus-visible,button:focus-visible { outline: 2px dashed var(--fg); outline-offset: 4px; }
+figure,p,h1,h2,h3,h4 { margin: 0; }
+::selection { color: var(--bg); background: var(--fg); }
+.hud,.hero__top,.hero__bottom,.eyebrow,.specimen,.cta,.section-head__index,small,.portrait figcaption,.banner,.manifest,.matrix h4,.footer-nav,.back { font-family: var(--mono); text-transform: uppercase; }
+.hud { height: 48px; position: sticky; top: 0; z-index: 15; background: var(--bg); border-bottom: 1px solid var(--border); display: flex; align-items: center; padding: 0 clamp(16px,2.9vw,54px); gap: 20px; font-size: 10px; letter-spacing: .045em; }
+.brand { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; font: 700 14px var(--display); letter-spacing: -.035em; }
+.brand img { width: 31px; height: 31px; }
+.brand span { font: 10px var(--mono); color: var(--muted); }
+[data-theme=light] .brand img,[data-theme=light] .specimen__figure,[data-theme=light] .avatar-art,[data-theme=light] .preview { filter: invert(1); }
+.hud__status { font-size: 8px; white-space: nowrap; color: var(--sub); line-height: 1.7; }
+.hud__status span { color: var(--muted); }
+.hud__status i,.specimen figcaption i { display: inline-block; width: 5px; height: 5px; background: var(--fg); margin-right: 4px; }
+.hud nav { display: flex; align-self: stretch; align-items: stretch; margin: auto; height: 100%; gap: clamp(10px,1.8vw,32px); }
+.hud nav a { display: flex; gap: 4px; align-items: center; position: relative; color: var(--muted); }
+.hud nav small { font: inherit; }
+.hud nav a[aria-current],.hud nav a:hover { color: var(--fg); }
+.hud nav a[aria-current]::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: var(--fg); }
+.hud__controls,.languages { display: flex; align-items: center; gap: 10px; }
+.languages { border: 1px solid var(--border); gap: 0; }
+.hud button { font: 10px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.languages button { height: 24px; padding: 0 7px; color: var(--muted); }
+.languages button[aria-pressed=true] { color: var(--bg); background: var(--fg); }
+.invert { display: flex; align-items: center; gap: 6px; border: 1px solid var(--border); padding: 0 8px; height: 26px; }
+.invert span { font-size: 15px; }
+.invert small { font-size: 8px; color: var(--muted); border-left: 1px solid var(--border); padding-left: 6px; }
+.invert:hover small { color: inherit; }
+.invert:hover,.back:hover { background: var(--fg); color: var(--bg); }
+.hud__status[data-offline=true] i { background: none; border: 1px solid var(--muted); }

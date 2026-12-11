@@ -1,0 +1,65 @@
+.hero { height: calc(100svh - 48px); min-height: 605px; padding: clamp(18px,2.8vw,48px); position: relative; }
+.hero__frame { height: 100%; position: relative; border: 1px solid var(--border); isolation: isolate; background-image: radial-gradient(var(--grid) 1px,transparent 1.35px); background-size: 16px 16px; }
+.hero__top,.hero__bottom { position: absolute; left: 24px; right: 24px; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 9px; letter-spacing: .09em; color: var(--muted); }
+.hero__top { top: 19px; }
+.hero__top>span { display: flex; align-items: center; gap: 10px; }
+.hero__top b { font-weight: 400; }
+.section-chip { border: 1px solid var(--sub); background: var(--fg); color: var(--bg); padding: 3px 6px; font-size: 10px; }
+.barcode { width: 44px; height: 13px; background: repeating-linear-gradient(90deg,var(--sub) 0 1px,transparent 1px 3px,var(--sub) 3px 6px,transparent 6px 8px,var(--sub) 8px 10px,transparent 10px 13px); }
+.hero__bottom { bottom: 18px; font-size: 9px; color: var(--sub); }
+.hero__bottom a { display: flex; align-items: center; gap: 10px; }
+.hero__bottom a span { font-size: 16px; }
+.hero__scale { position: absolute; left: 50%; transform: translateX(-50%); width: 74px; height: 7px; border-left: 1px solid var(--muted); border-right: 1px solid var(--muted); background: repeating-linear-gradient(90deg,transparent 0 5px,var(--muted) 5px 6px) bottom/100% 3px no-repeat; }
+.terrain { position: absolute; z-index: -1; inset: auto 0 0; width: 100%; height: 57%; pointer-events: none; overflow: hidden; }
+.terrain__surface { display: block; width: 100%; height: 100%; transform: scale(1.03); will-change: transform; }
+.hero__center { height: 100%; max-width: 1500px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,1.23fr) minmax(0,1fr); align-items: center; padding: 0 clamp(36px,6.3vw,116px) 1%; gap: clamp(8px,2vw,50px); }
+.eyebrow { display: flex; align-items: center; gap: 11px; color: var(--sub); font-size: 10px; letter-spacing: .16em; font-weight: 500; }
+.eyebrow i { height: 2px; width: 25px; background: var(--fg); }
+.sculpture { position: relative; aspect-ratio: 1.87; width: 100%; margin: 16px 0 12px; }
+.sculpture h1 { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; line-height: .9; letter-spacing: -.045em; font-family: var(--mono); font-weight: 400; transform: perspective(800px) rotateY(-9deg) rotateZ(-2deg); font-size: clamp(38px,5.6vw,100px); text-shadow: 1px 1px var(--muted),2px 2px var(--muted),3px 3px #555,4px 4px #262626,5px 5px #262626; opacity: 0; }
+.sculpture h1 span,.sculpture h1 strong { display: block; }
+.sculpture h1 strong { font-size: 1.73em; letter-spacing: -.055em; }
+.sculpture canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; transition: opacity .8s ease; }
+.sculpture--ready canvas { opacity: 1; }
+.hero__role { font: clamp(14px,1.38vw,21px) var(--mono); letter-spacing: -.035em; display: flex; align-items: center; gap: 10px; color: var(--sub); }
+.hero__role>span { font-size: 24px; }
+.cta { display: inline-flex; align-items: stretch; background: var(--fg); color: var(--bg); margin-top: 28px; font-size: 11px; letter-spacing: .09em; border: 1px solid var(--fg); animation: materialize .5s .8s both; position: relative; isolation: isolate; }
+.cta span { display: flex; align-items: center; gap: 12px; padding: 0 20px; }
+.cta b { font-weight: 400; opacity: .65; }
+.cta i { font: 20px/41px var(--mono); width: 43px; text-align: center; border-left: 1px solid var(--bg); }
+.cta:before,.socials a:before { content: ''; position: absolute; inset: 0; background: var(--bg); transform: scaleX(0); transform-origin: left; transition: transform .23s; z-index: -1; }
+.cta:hover { color: var(--fg); }
+.cta:hover i { border-color: var(--fg); }
+.cta:hover:before,.socials a:hover:before { transform: scaleX(1); }
+.specimen { position: relative; text-align: center; align-self: center; margin-top: -5%; color: var(--muted); font-size: 8px; letter-spacing: .12em; }
+.specimen__label { display: flex; align-items: center; justify-content: center; gap: 9px; }
+.specimen__label b { font-weight: 500; color: var(--sub); }
+.specimen__drawing { position: relative; aspect-ratio: 1.17; }
+.scope,.specimen__figure { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: contain; }
+.scope { opacity: .47; }
+.specimen__figure { width: 91%; height: 100%; left: 4.5%; will-change: transform; }
+.specimen__kanji { position: absolute; right: 2%; bottom: 9%; font: clamp(18px,2.7vw,45px) serif; color: var(--sub); }
+.specimen figcaption { font-size: 8px; letter-spacing: .15em; position: relative; }
+.specimen figcaption span { color: var(--muted); }
+.specimen figcaption i { width: 4px; height: 4px; margin-right: 6px; }
+.corner { position: absolute; width: 11px; height: 11px; color: var(--sub); pointer-events: none; }
+.corner:before,.corner:after { content: ''; position: absolute; background: currentColor; }
+.corner:before { top: 5px; width: 11px; height: 1px; }
+.corner:after { left: 5px; width: 1px; height: 11px; }
+.corner--tl,.corner--bl { left: -6px; }
+.corner--tr,.corner--br { right: -5px; }
+.corner--tl,.corner--tr { top: -6px; }
+.corner--bl,.corner--br { bottom: -5px; }
+.atmosphere { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4; }
+.cursor { display: none; }
+::-webkit-scrollbar { width: 9px; background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 0!important; }
+@media(pointer:fine) {
+  .cursor { display: block; pointer-events: none; position: fixed; left: 0; top: 0; width: 0; height: 0; z-index: 30; opacity: 0; color: var(--fg); will-change: transform; }
+  .cursor:before,.cursor:after { content: ''; position: absolute; background: currentColor; transform: translate(-50%,-50%); box-shadow: 0 0 1px var(--bg); transition: transform .15s; }
+  .cursor:before { width: 14px; height: 1px; }
+  .cursor:after { height: 14px; width: 1px; }
+  .cursor--snap:before { transform: translate(-50%,-50%) scaleX(1.57); }
+  .cursor--snap:after { transform: translate(-50%,-50%) scaleY(1.57); }
+  body,a,button { cursor: none; }
+}

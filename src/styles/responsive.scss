@@ -1,0 +1,52 @@
+@media(max-width:1120px) {
+  .hud__status span { display: none; }
+  .hud { gap: 12px; }
+  .hero__center { padding-inline: 5vw; }
+}
+@media(max-width:900px) {
+  .hud__status { display: none; }
+  .hud nav { gap: 11px; font-size: 9px; }
+  .hero { min-height: 540px; }
+  .hero__center { gap: 0; }
+  .project__body,.pillars article { padding: 18px; }
+}
+@media(max-width:700px) {
+  .invert small { display: none; }
+  .hud { justify-content: space-between; }
+  .hud nav { display: none; }
+  .hero { min-height: 620px; padding: 14px; }
+  .hero__top,.hero__bottom { left: 14px; right: 14px; font-size: 8px; }
+  .hero__top { top: 14px; }
+  .hero__center { display: flex; flex-direction: column; justify-content: center; align-items: stretch; padding: 48px 6% 40px; gap: 8px; }
+  .hero__copy { position: relative; z-index: 2; }
+  .eyebrow { font-size: 9px; }
+  .sculpture { width: min(100%,390px); aspect-ratio: 2.2; margin: 9px 0; }
+  .sculpture h1 { font-size: clamp(36px,9.5vw,52px); }
+  .hero__role { font-size: 14px; }
+  .hero__role>span { font-size: 18px; }
+  .cta { margin-top: 12px; }
+  .specimen { width: min(65%,250px); align-self: flex-end; margin: -16px 0 0; }
+  .specimen__drawing { aspect-ratio: 1.25; }
+  .specimen__label,.specimen figcaption { font-size: 7px; }
+  .specimen__kanji { font-size: 23px; }
+  .terrain { height: 47%; }
+  .hero__scale { display: none; }
+  .profile,.projects,.pillars,footer { grid-template-columns: 1fr; }
+  .portrait { border-right: 0; border-bottom: 1px solid var(--border); }
+  .portrait__image { height: 260px; }
+  .content section { margin: 22px 0 50px; }
+  .project__body { padding: 22px; }
+  .matrix h4 { width: 100%; border-bottom: 1px solid var(--border); }
+  .matrix span { padding: 9px; }
+  .profile__copy { padding: 20px; }
+  .section-head { gap: 12px; }
+  .section-head__kanji { font-size: 25px; }
+  footer>div,footer>nav,footer>div:last-child { border-right: 0; border-bottom: 1px solid var(--border); text-align: left; padding: 20px 0; }
+  .project h3 { font-size: 28px; }
+  .pillars b { float: right; margin: 0; }
+  .pillars p { margin-top: 14px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { animation-duration: .01ms!important; animation-delay: 0s!important; transition-duration: .01ms!important; }
+}
