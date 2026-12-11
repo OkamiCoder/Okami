@@ -120,7 +120,7 @@ export default function Sculpture({
       root.classList.remove('sculpture--ready');
       ready = false;
     }
-    new FontLoader().load('/assets/hero-type.json', font => {
+    new FontLoader().load(import.meta.env.BASE_URL + 'assets/hero-type.json', font => {
       if (disposed) return;
       const block = new THREE.Group();
       const texts = [first, second];

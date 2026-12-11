@@ -37,7 +37,7 @@ export function Plate({
   onDimensions?: (width: number, height: number) => void;
 }) {
   const [failed, setFailed] = useState(false);
-  return failed ? kind === -1 ? <img className="avatar-art" src="/assets/wolf.svg" alt={alt} /> : <Preview kind={kind} alt={alt} /> : <img src={'/assets/' + (file.includes('.') ? file : file + '.png')} alt={alt} loading="lazy" decoding="async" onLoad={({currentTarget}) => onDimensions?.(currentTarget.naturalWidth, currentTarget.naturalHeight)} onError={() => setFailed(true)} />;
+  return failed ? kind === -1 ? <img className="avatar-art" src={`${import.meta.env.BASE_URL}assets/wolf.svg`} alt={alt} /> : <Preview kind={kind} alt={alt} /> : <img src={import.meta.env.BASE_URL + 'assets/' + (file.includes('.') ? file : file + '.png')} alt={alt} loading="lazy" decoding="async" onLoad={({currentTarget}) => onDimensions?.(currentTarget.naturalWidth, currentTarget.naturalHeight)} onError={() => setFailed(true)} />;
 }
 export function Specimen() {
   const {
@@ -47,7 +47,7 @@ export function Specimen() {
     <div className="specimen__label"><b>FIG. 001</b><span>/</span>{t.object}</div>
     <div className="specimen__drawing">
       <svg className="scope" viewBox="0 0 420 380" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth=".7"><circle cx="210" cy="190" r="140" strokeDasharray="2 6" /><path d="M12 190h396M210 12v356" strokeDasharray="3 7" /><path d="M30 67v-12h12m336 0h12v12M30 311v12h12m336 0h12v-12" /><path d="M12 178v24m396-24v24" /></g></svg>
-      <img className="specimen__figure" src="/assets/girl.svg" alt={t.object + ' — 少女'} />
+      <img className="specimen__figure" src={`${import.meta.env.BASE_URL}assets/girl.svg`} alt={t.object + ' — 少女'} />
       <span className="specimen__kanji" aria-hidden="true">少女</span>
     </div>
     <figcaption><i />ANIMA_001 <span>// {t.mesh}</span></figcaption>

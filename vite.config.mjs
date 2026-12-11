@@ -16,7 +16,10 @@ const aliases = Object.fromEntries(styles.map(name => [
   fileURLToPath(new URL('./src/styles/' + name + '.scss.css', import.meta.url))
 ]))
 
+// GitHub Pages serves project sites from /<repo>/. The workflow sets BASE_PATH
+// from the repository name; local builds and dev use the server root.
 export default defineConfig({
+  base: process.env.BASE_PATH || '/',
   resolve: {alias: {
     ...(!installed('gsap') ? {gsap: nativeMotion} : {}),
     ...(!hasSass ? aliases : {})

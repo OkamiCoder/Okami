@@ -41,7 +41,7 @@ function SocialIcon({
   return <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fillRule="evenodd" d={d[n]} /></svg>;
 }
 function Brand() {
-  return <a className="brand" href="#hero"><img src="/assets/mark.svg" alt="" /><b>OKAMICODER</b><span>// 狼</span></a>;
+  return <a className="brand" href="#hero"><img src={`${import.meta.env.BASE_URL}assets/mark.svg`} alt="" /><b>OKAMICODER</b><span>// 狼</span></a>;
 }
 function SectionHead({
   n,
